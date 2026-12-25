@@ -1,0 +1,21 @@
+/* Hover effects, all in one place. Loaded last, and only where a real pointer exists. */
+.header nav a { background: linear-gradient(var(--violet), var(--violet)) 0 calc(100% - 0.35rem) / 0 2px no-repeat; transition: color 0.2s, background-size 0.3s; }
+.links a { transition: color 0.2s, background-color 0.2s, box-shadow 0.25s, transform 0.25s; }
+.hit p, .hit a, .passage, .skill-row { transition: background-color 0.2s, box-shadow 0.2s, color 0.2s; }
+
+@media (hover: hover) {
+  .header nav a:hover { color: var(--text); background-size: 100% 2px; }
+
+  .links a:not(.primary):hover, .hit a:hover { color: #c4b5fd; }
+  .links .primary:hover { transform: translateY(-2px); background: #ede9fe; box-shadow: 0 10px 36px -8px rgb(139 92 246 / 0.75); }
+  .links .primary:active { transform: none; }
+
+  .photo:hover { border-color: var(--violet); box-shadow: 0 0 60px -12px rgb(139 92 246 / 0.6); }
+  .photo:hover img { transform: scale(1.035); }
+
+  .ask-suggestions button:hover { color: var(--text); box-shadow: inset 3px 0 var(--violet); }
+
+  .results li:hover .result-bar span { background-color: var(--violet-text); }
+  .passage:not(:target):hover { background: rgb(139 92 246 / 0.08); }
+  .skills button:hover { color: #ddd6fe; background: rgb(139 92 246 / 0.2); box-shadow: inset 0 0 0 1px rgb(139 92 246 / 0.55); }
+}

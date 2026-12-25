@@ -1,0 +1,16 @@
+.job { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.5rem clamp(2rem, 5vw, 5rem); margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+.job-head { position: sticky; top: 6rem; align-self: start; }
+.job h3 { margin-bottom: 0.35rem; font-size: var(--step-2); font-weight: 700; letter-spacing: -0.02em; }
+.quiet { color: var(--muted); }
+/* Lines the first point up with the job title beside it. */
+.job ul { margin-top: -0.5rem; }
+.passage { position: relative; padding: 0.7rem 1.25rem; margin-left: -1.25rem; border-radius: 6px; font-size: var(--step-1); scroll-margin-top: 30vh; }
+.job-points .passage { padding-left: 2.5rem; }
+.job-points .passage::before { content: ''; position: absolute; left: 1.25rem; top: 1.45rem; width: 6px; height: 6px; border-radius: 50%; background: var(--violet-text); }
+/* The line a visitor followed a citation to. */
+:target.passage, :target.skill-row { background: rgb(139 92 246 / 0.16); box-shadow: inset 4px 0 var(--violet); }
+@media (max-width: 52rem) {
+  .job { grid-template-columns: minmax(0, 1fr); }
+  .job-head { position: static; }
+  .job ul { margin-top: 0; }
+}

@@ -1,0 +1,13 @@
+.backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.glow { position: absolute; width: min(70rem, 190vw); aspect-ratio: 1; border-radius: 50%; will-change: transform; }
+.glow-violet { top: -18rem; right: -22rem; background: radial-gradient(closest-side, rgb(139 92 246 / 0.24), transparent); animation: drift-violet 22s ease-in-out infinite alternate; }
+.glow-blue { bottom: -34rem; left: -26rem; background: radial-gradient(closest-side, rgb(59 130 246 / 0.17), transparent); animation: drift-blue 28s ease-in-out infinite alternate; }
+@keyframes drift-violet { to { transform: translate(-32vw, 24vh) scale(1.15); } }
+@keyframes drift-blue { to { transform: translate(34vw, -26vh) scale(0.9); } }
+
+.dots {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgb(167 139 250 / 0.28) 1px, transparent 1.5px) 0 0 / 26px 26px;
+  mask-image: radial-gradient(18rem circle at var(--x, -20rem) var(--y, -20rem), #000, transparent);
+}

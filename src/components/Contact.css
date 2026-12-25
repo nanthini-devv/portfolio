@@ -1,0 +1,2 @@
+.contact { margin-top: var(--section); padding-block: clamp(4rem, 9vw, 7rem); background: var(--bg-raised); border-top: 1px solid var(--line); }
+.contact h2 { max-width: 20ch; }

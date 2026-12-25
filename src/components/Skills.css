@@ -1,0 +1,6 @@
+.skills { margin-top: 2.5rem; }
+.skill-row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 0.25rem clamp(2rem, 5vw, 5rem); padding: 1rem 1.25rem; margin-inline: -1.25rem; border-radius: 6px; scroll-margin-top: 30vh; }
+.skills dt { padding-top: 0.45rem; color: var(--muted); }
+.skills dd { display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin-inline: -0.65rem; }
+.skills button { padding: 0.25rem 0.65rem; font-size: var(--step-2); font-weight: 650; letter-spacing: -0.02em; background: none; border: 0; cursor: pointer; border-radius: 8px; transition: color 0.2s, background-color 0.2s, box-shadow 0.2s; }
+@media (max-width: 40rem) { .skill-row { grid-template-columns: minmax(0, 1fr); } }
